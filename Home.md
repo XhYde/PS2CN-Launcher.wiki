@@ -27,9 +27,7 @@
   
 ## 汉化效果
 ![image](https://github.com/XhYde/PS2CN-Launcher/raw/master/Readme%20pic/ps2cn%E6%B1%89%E5%8C%96%E5%99%A8%E5%8F%91%E5%B8%83%E5%B8%962.jpg)
-  
 ![image](https://github.com/XhYde/PS2CN-Launcher/raw/master/Readme%20pic/ps2cn%E6%B1%89%E5%8C%96%E5%99%A8%E5%8F%91%E5%B8%83%E5%B8%963.jpg)
-  
 ![image](https://github.com/XhYde/PS2CN-Launcher/raw/master/Readme%20pic/ps2cn%E6%B1%89%E5%8C%96%E5%99%A8%E5%8F%91%E5%B8%83%E5%B8%964.jpg)
   
 ## _汉化器使用说明_
@@ -44,10 +42,9 @@
 2. `【初次使用或更新时】`：从百度网盘，下载【最新版】PS2CN汉化器安装包.exe。  
 **请继续仔细阅读说明，下载链接在最后。**  
 ![image](https://github.com/XhYde/PS2CN-Launcher/blob/master/Readme%20pic/ps2cn%E6%B1%89%E5%8C%96%E5%99%A8%E5%8F%91%E5%B8%83%E5%B8%965.png)  
-  
 ![image](https://github.com/XhYde/PS2CN-Launcher/blob/master/Readme%20pic/ps2cn%E6%B1%89%E5%8C%96%E5%99%A8%E5%8F%91%E5%B8%83%E5%B8%966.png)
   
-3. `【初次使用或更新时】`：运行安装包.exe，将PS2CN汉化器安装（解压缩）至你希望存放的【任意位置】。（安装后即可使用）
+3. `【初次使用或更新时】`：运行安装包.exe，将PS2CN汉化器安装（解压缩）至你希望存放的【任意位置】。（安装后即可使用）  
 ![image](https://github.com/XhYde/PS2CN-Launcher/blob/master/Readme%20pic/ps2cn%E6%B1%89%E5%8C%96%E5%99%A8%E5%8F%91%E5%B8%83%E5%B8%967.png) ![image](https://github.com/XhYde/PS2CN-Launcher/blob/master/Readme%20pic/ps2cn%E6%B1%89%E5%8C%96%E5%99%A8%E5%8F%91%E5%B8%83%E5%B8%968.png)
   
 4. `【每次游戏前】`：运行PS2CN汉化器.exe。  
