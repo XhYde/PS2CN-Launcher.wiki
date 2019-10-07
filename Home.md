@@ -206,8 +206,8 @@ V·P·N国内外【流量分流】工具。
 作者QQ：94291476 (网盘被禁用地区请勿找我单传。请随意加入行星边际群，群文件基本都有汉化下载)  
 Email：xhyde.chen@gmail.com  
   
-制作：XhYde
-翻译：XhYde、Scenarios、Forest、末童
+制作：XhYde  
+翻译：XhYde、Scenarios、Forest、末童  
 翻译参考：狗城  
 背景图作者：Faven(Reddit论坛用户名/u/Faven)，已私信获得作品使用许可，感谢图作者。  
 俄服信息提供：神级土豆(mysjtd)  
